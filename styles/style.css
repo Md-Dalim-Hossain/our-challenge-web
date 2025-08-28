@@ -1,0 +1,214 @@
+/* google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Azeret+Mono:ital,wght@0,100..900;1,100..900&display=swap');
+.azeret-mono{
+  font-family: "Azeret Mono", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* universal selector */
+html{
+    scroll-behavior: smooth;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* shared style */
+/* .main-title{
+    font-size: 32px;
+    font-weight: 800;
+    color: #0D1321;
+} */
+.sub-title{
+    font-size: 24px;
+    line-height: 36px;
+    font-weight: 700;
+    color: #0D1321B3;
+}
+.main-title{
+    font-size: 32px;
+    font-weight: 800;
+    color: #0D1321;
+    line-height: 36px;
+}
+.sub-title-2{
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 36px;
+    color: #0D1321;
+}
+.paragraph{
+    font-size: 16px;
+    line-height: 26px;
+    color: #0D1321;
+    opacity: 0.7;
+    margin: 20px 0px;
+}
+.button{
+    padding: 12px 20px;
+    opacity: 0.7;
+    border: 1px solid #0D1321;
+    background: transparent;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn-link{
+    text-decoration: none;
+    color: #0D1321;
+    
+}
+
+/* nabr style start */
+.nav-bar{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+}
+.banner{
+    background-image: url("../assets/Hero-bg.png");
+    height: 652px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 220px;
+
+}
+.banner-detail{
+    text-align: center;
+}
+.banner-detail> h1{
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 50px;
+    color: #0D1321;
+}
+.banner-detail > button > a {
+    text-decoration: none;
+    color: black;
+}
+
+/* main section style */
+.main{
+    width: 1000px;
+    margin: 0 auto;
+    margin-top: 70px;
+    margin-bottom: 70px;
+
+}
+
+/* section style */
+section{
+    margin: 100px 0px;
+}
+
+/* .why-web-dev section style */
+.why-web-dev-title{
+    text-align: center;
+}
+.why-web-dev-detail{
+    padding: 50px;
+}
+.change-the-world, .help-people{
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    margin-bottom: 40px;
+}
+
+/* motivation section style */
+.motivation-title{
+    text-align: center;
+}
+.motivation-detail{
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid goldenrod;
+}
+.motivation-video{
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* My Current Target style */
+.my-current-target-title{
+    text-align: center;
+    margin-bottom: 100px;
+}
+.my-current-target-detail{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+.html, .css, .js{
+    padding: 15px;
+    border-radius: 5px;
+}
+.html{
+    background-color: #ff4b1e1c;
+}
+.css{
+    background-color: #004de815;
+}
+
+/*my next target style */
+.my-next-target-title{
+    text-align: center;
+}
+.knowledge{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    margin: 50px 0px;
+    padding: 20px;
+    border: 1px solid rgba(65, 55, 1, 0.445);
+    border-radius: 5px;
+}
+
+/* support me section style */
+.support{
+    width: 100%;
+    height: 350px;
+    background-image: url("../assets/handshake.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.support-content{
+    text-align: center;
+}
+.support-content > h2, .support-content > p{
+    color: white;
+}
+.support-content > input {
+    width: 550px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    font-size: 15px;
+}
+.support-content > button{
+    background-color: white;
+}
+
+/* footer section style */
+.footer{
+    background-color: rgba(2, 48, 48, 0.349);
+    padding: 30px 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.footer-icon > a {
+    margin: 0px 10px;
+}
